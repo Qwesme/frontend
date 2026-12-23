@@ -1,0 +1,19 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 20px;
+  font-size: 0.8rem;
+}
+
+.filters a {
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+}
+
+.filters a.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}

@@ -1,0 +1,52 @@
+.back {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+
+.layout {
+  display: grid;
+  gap: 20px;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 14px;
+  background: var(--sand);
+}
+
+.price {
+  font-size: 1.3rem;
+  margin: 6px 0 14px;
+}
+
+.description {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.delivery {
+  color: var(--green);
+  font-size: 0.8rem;
+  margin-bottom: 10px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+}
+
+@media (min-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+}
